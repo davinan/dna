@@ -7,13 +7,13 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Davi Nakajima An / Personal Website"
+title                    : "Davi Nakajima An"
 title_separator          : "-"
 name                     : &name "Davi Nakajima An"
-description              : &description "PhD Candidate @ Institute for Protein Design (UW / DiMaio Lab)"
-url                      : https://davinan.github.io/dna # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "dna"
+description              : &description "Davi Nakajima An models and engineers biomolecular interactions in the DiMaio Lab at the University of Washington’s Institute for Protein Design."
+url                      : https://davinan.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+baseurl                  : "/dna" # the subpath of your site, e.g. "/blog"
+repository               : "davinan/dna"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Davi Nakajima An"
   avatar           : "profile.jpg"
-  bio              : "PhD Candidate at the Institute for Protein Design (UW / DiMaio Lab), working on improving biomolecular structure-prediction models for modeling and engineering protein-ligand and antibody-antigen interactions"
+  bio              : "PhD candidate in Molecular Engineering & Sciences at the University of Washington"
   location         : "Seattle, WA"
   employer         : "Institute for Protein Design<br>University of Washington"
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=ICrNs9QAAAAJ&hl=en"
-  email            :
+  email            : "davi.nakajima.an@gmail.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -109,7 +109,6 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "DaviNakajima"
   vine             :
   weibo            :
   xing             :
@@ -123,6 +122,33 @@ include:
   - _pages
   - files
 exclude:
+  # Keep AcademicPages examples and maintenance tools out of the live site.
+  - _posts
+  - _portfolio
+  - _talks
+  - _teaching
+  - _selected_publications
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/readme.md
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/teaching.html
+  - _pages/terms.md
+  - _pages/year-archive.html
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - CHANGELOG.md
+  - CONTRIBUTING.md
+  - README.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -175,78 +201,22 @@ kramdown:
 
 # Collections
 collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
   publications:
     output: true
     permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
-    output: true
-    permalink: /:collection/:path/
-  selected_publications:
-    output: true
-    permalink: /:collection/:path/
 
-
-# Defaults
 defaults:
-  # _posts
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: true
-      share: true
-      related: true
-  # _pages
   - scope:
       path: ""
       type: pages
     values:
-      layout: single
-      author_profile: true
-  # _teaching
-  - scope:
-      path: ""
-      type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _publications
+      layout: profile
   - scope:
       path: ""
       type: publications
     values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
+      layout: paper
+      section: publications
 
 # Sass/SCSS
 sass:
@@ -274,6 +244,7 @@ whitelist:
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
+  - jekyll-redirect-from
   - jemoji
 
 

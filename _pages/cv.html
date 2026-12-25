@@ -1,0 +1,62 @@
+---
+layout: profile
+title: Curriculum vitae
+section: cv
+permalink: /cv/
+redirect_from:
+  - /resume
+description: Education, research and engineering experience, and honors of Davi Nakajima An. Download the two-page research CV.
+---
+<div class="wrap inner cv">
+  <div class="section-heading">
+    <h1>Curriculum vitae</h1>
+    <a class="button" download="Davi_Nakajima_An_CV.pdf" href="{{ '/files/resume.pdf' | relative_url }}"><svg class="icon" aria-hidden="true"><use href="#download"/></svg> Download CV (PDF)</a>
+  </div>
+  <p class="cv-name">{{ site.name }} <span>·</span> <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+  <section class="block">
+    <h2>Research and engineering</h2>
+    <dl class="record">
+      <div>
+        <dt>PhD candidate, DiMaio Lab</dt>
+        <dd>Institute for Protein Design, University of Washington</dd>
+        <dd class="date">2022 – present</dd>
+        <dd>
+          <ul class="projects-cv">
+            <li>I developed <a href="{{ '/publications/copal/' | relative_url }}">COPAL</a> to predict which chemical signals activate bacterial receptors. For RALPH, I generated over a million synthetic protein–ligand structures and released predictions for 10,496 receptor sequences.</li>
+            <li>I trained protein–ligand structure prediction models on up to 64 GPUs using PyTorch DistributedDataParallel and PyTorch Lightning.</li>
+            <li>I wrote training code for a RoseTTAFold3 (RF3) variant used in the <a href="{{ '/publications/cage/' | relative_url }}">CaGE enzyme design study</a>. It uses hotspot inputs to specify where a protein should bind another protein or a ligand.</li>
+            <li>I modeled how pregnenolone sulfate binds to <a href="{{ '/publications/ninj1/' | relative_url }}">NINJ1</a>. I’m now screening libraries of a million compounds for other inhibitors of NINJ1 oligomerization.</li>
+            <li>I redesigned the linkers in a <a href="{{ '/publications/2026-07-02-cid-linker-length' | relative_url }}">fluorescent cannabidiol biosensor</a> using RFdiffusion and ProteinMPNN. The two designs increased peak fluorescence to 260% and 283% above baseline.</li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt>Protein structure prediction, Skolnick Lab</dt>
+        <dd>Georgia Institute of Technology</dd>
+        <dd class="date">2020 – 2022</dd>
+        <dd>I helped develop and test <a href="https://github.com/FreshAirTonight/af2complex">AF2Complex</a>. We used it to screen nearly 1,500 <i>E. coli</i> proteins for interactions.</dd>
+      </div>
+      <div>
+        <dt>Biomedical text mining, Mitchell Lab</dt>
+        <dd>Georgia Institute of Technology</dd>
+        <dd class="date">2020 – 2022</dd>
+        <dd>I worked on learning text labeling rules from human feedback and contributed software and curated data to SemNet 2.0.</dd>
+      </div>
+      <div>
+        <dt>Software engineering intern, Portal AI</dt>
+        <dd>Facebook</dd>
+        <dd class="date">May – August 2020</dd>
+        <dd>I built tools for pose estimation and contributed image processing code to <a href="https://github.com/facebookresearch/detectron2">Detectron2</a>.</dd>
+      </div>
+    </dl>
+    <a class="text-link" href="{{ '/publications/' | relative_url }}">All publications <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </section>
+  <section class="block"><h2>Education</h2>{% include education.html %}</section>
+  <section class="block">
+    <h2>Honors</h2>
+    <dl class="record">
+      <div><dt>College of Engineering Dean’s Fellowship</dt><dd>University of Washington</dd><dd class="date">2022</dd></div>
+      <div><dt>HackGT 5 winner</dt><dd>One of eight projects selected from 189 entries</dd><dd class="date">2018</dd></div>
+    </dl>
+  </section>
+</div>

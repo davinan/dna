@@ -1,0 +1,19 @@
+---
+layout: profile
+title: Sitemap
+permalink: /sitemap/
+---
+<div class="wrap inner">
+  <h1>Sitemap</h1>
+  <ul>
+    {% for item in site.data.navigation.main %}
+    <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+    {% endfor %}
+  </ul>
+  <h2>Publications</h2>
+  <ul>
+    {% for paper in site.publications reversed %}
+    <li><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a></li>
+    {% endfor %}
+  </ul>
+</div>

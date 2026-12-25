@@ -1,0 +1,17 @@
+---
+layout: profile
+---
+<article class="wrap inner paper">
+  <a class="text-link" href="{{ '/publications/' | relative_url }}"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg> All publications</a>
+  <h1>{{ page.title | escape }}</h1>
+  {% assign paper = page %}
+  {% include byline.html %}
+  <div class="abstract">{{ content }}</div>
+  {% include paper-links.html %}
+  {% if page.illustration_caption %}
+  <figure>
+    <img width="1600" height="900" loading="lazy" src="{{ page.illustration | relative_url }}" alt="{{ page.illustration_alt | escape }}">
+    <figcaption>{{ page.illustration_caption | escape }} <a href="{{ page.structure_url | escape }}">{{ page.structure_label | escape }}</a></figcaption>
+  </figure>
+  {% endif %}
+</article>

@@ -1,22 +1,13 @@
-# main links links
 main:
-  - title: "Publications"
+  - title: About
+    section: about
+    url: /
+  - title: Research
+    section: research
+    url: /#research
+  - title: Publications
+    section: publications
     url: /publications/
-
-  # - title: "Talks"
-  #   url: /talks/    
-
-  # - title: "Teaching"
-  #   url: /teaching/    
-    
-  # - title: "Portfolio"
-  #   url: /portfolio/
-        
-  # - title: "Blog Posts"
-  #   url: /year-archive/
-    
-  - title: "CV"
+  - title: CV
+    section: cv
     url: /cv/
-    
-  # - title: "Guide"
-  #   url: /markdown/

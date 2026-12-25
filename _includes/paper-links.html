@@ -1,0 +1,6 @@
+<div class="resources">
+  <a href="{{ paper.paperurl | escape }}">{% if paper.kind == 'Preprint' %}Preprint{% elsif paper.kind == 'Conference abstract' %}Abstracts{% else %}Paper{% endif %} <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+  {% for link in paper.resources %}
+  <a href="{{ link.url | escape }}">{{ link.label | escape }} <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+  {% endfor %}
+</div>

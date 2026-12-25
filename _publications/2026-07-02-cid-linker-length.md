@@ -1,13 +1,19 @@
 ---
-title: "Linker-Length Landscape Mapping Enables Coupling of Diverse Synthetic Chemically Induced Dimerization Systems to Molecular Readouts"
-collection: publications
+title: Linker-Length Landscape Mapping Enables Coupling of Diverse Synthetic Chemically Induced Dimerization Systems to Molecular Readouts
 permalink: /publications/2026-07-02-cid-linker-length
-excerpt: 'We map how linker length couples diverse synthetic chemically induced dimerization (CID) systems to fluorescent sensor readouts, yielding sensors with dynamic ranges up to 1270% in mammalian cells.'
+redirect_from:
+  - /selected_publications/2026-07-02-cid-linker-length
 date: 2026-07-02
-venue: 'bioRxiv (Preprint)'
-paperurl: https://www.biorxiv.org/content/10.64898/2026.07.01.735888v1
-citation: 'Pan Y, Kang S, **Nakajima An D**, Yu Y, DiMaio F, Gu L. Linker-Length Landscape Mapping Enables Coupling of Diverse Synthetic Chemically Induced Dimerization Systems to Molecular Readouts. bioRxiv; 2026. doi: https://doi.org/10.64898/2026.07.01.735888'
+kind: Preprint
+venue: bioRxiv
+authors: Y. Pan, S. Kang, D. Nakajima An, Y. Yu, F. DiMaio, L. Gu
+paperurl: https://doi.org/10.64898/2026.07.01.735888
+feature: 2
+illustration: /images/research/sensor.webp
+illustration_alt: A schematic biosensor with a green fluorescent protein between two teal binding domains.
+headline: Fluorescent biosensors
+description: I redesigned the linkers in a fluorescent sensor to make it glow more brightly when it detects cannabidiol.
 ---
-We introduce a strategy for coupling synthetic chemically induced dimerization (CID) systems to functional readouts by engineering the linker-mediated coupling interface. Using single-fluorescent-protein sensors built around circularly permuted GFP, we mapped how paired N- and C-terminal linker lengths determine CID-to-output coupling across nanobody-, monobody-, and de novo-designed CID architectures, yielding sensors with dynamic ranges up to 1270% and robust responses in mammalian cells.
+When cannabidiol brings two nanobodies together, short protein linkers transmit that change to a fluorescent protein. Our team studied how the lengths of these linkers affect the strength of the signal across several sensor designs.
 
-Read our preprint here: [https://www.biorxiv.org/content/10.64898/2026.07.01.735888v1](https://www.biorxiv.org/content/10.64898/2026.07.01.735888v1)
+I modeled the cannabidiol sensor and redesigned its linkers to vary their rigidity. In our experiments, peak fluorescence rose 260% and 283% above baseline for the two redesigned sensors.
